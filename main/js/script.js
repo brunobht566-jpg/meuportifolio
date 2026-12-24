@@ -121,15 +121,15 @@ function voltarTopo() {
     });
 }
 
-// Impede o envio tradicional do formulário e confirma o recebimento da mensagem.
+// Abre o WhatsApp com a mensagem preenchida; o visitante só precisa tocar em enviar.
 function enviarFormulario(event) {
     // Evita que o navegador recarregue a página ao enviar o formulário.
     event.preventDefault();
 
-    // Busca o campo que contém o nome informado.
-    const nome = document.getElementById("nome");
-    if (nome) {
-        // Exibe uma saudação com o nome preenchido.
-        alert("Olá, " + nome.value + "! Sua mensagem foi recebida.");
-    }
+    const nome = document.getElementById("nome").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const mensagem = document.getElementById("mensagem").value.trim();
+    const texto = `Olá, Bruno! Sou ${nome} (${email}).\n\n${mensagem}`;
+
+    window.open("https://wa.me/5535992299906?text=" + encodeURIComponent(texto), "_blank", "noopener");
 }
