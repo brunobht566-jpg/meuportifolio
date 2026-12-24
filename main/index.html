@@ -53,7 +53,7 @@
 
                          <div class="sobre-texto">
                               <h3>Criando soluções através da tecnologia</h3>
-                              <p>Sou formado na área de Tecnologia da Informação e venho desenvolvendo conhecimentos em programação, desenvolvimento web e criação de sistemas.</p>
+                              <p>Sou estudante do curso Técnico em Desenvolvimento de Sistemas e venho desenvolvendo conhecimentos em programação, desenvolvimento web e criação de sistemas.</p>
                               <p>Tenho experiência acadêmica e prática com HTML, CSS, JavaScript, C, C++, programação orientada a objetos e banco de dados.</p>
                               <p>Meu objetivo é desenvolver projetos funcionais, organizados e fáceis de usar, sempre buscando evoluir profissionalmente.</p>
                          </div>
@@ -135,7 +135,7 @@
                                    <h3>TeckPink Financeiro</h3>
                                    <p>Aplicação para acompanhar saldo, receitas, despesas e lançamentos financeiros.</p>
                                    <div class="tags"><span class="tag-projeto">HTML</span><span class="tag-projeto">CSS</span><span class="tag-projeto">JavaScript</span></div>
-                                   <a class="botao botao-principal projeto-link" href="https://brunobht566-jpg.github.io/Teckpink-Financeiro/" target="_blank" rel="noopener noreferrer">Abrir site</a>
+                                   <a class="botao botao-principal projeto-link" href="https://brunobht566-jpg.github.io/Teckpink-Financeiro/?demo=1" target="_blank" rel="noopener noreferrer">Abrir site</a>
                               </div>
                          </div>
 
@@ -211,8 +211,8 @@
                     </div>
 
                     <div class="curriculo">
-                         <div class="cv-item"><h3>Formação</h3><p>Tecnologia da Informação.</p></div>
-                         <div class="cv-item"><h3>Habilidades</h3><p>HTML, CSS, JavaScript, C, C++, MySQL, JavaScript, POO, Git.</p></div>
+                         <div class="cv-item"><h3>Formação</h3><p>Técnico em Desenvolvimento de Sistemas (em andamento).</p></div>
+                         <div class="cv-item"><h3>Habilidades</h3><p>HTML, CSS, JavaScript, C, C++, MySQL, POO, Git.</p></div>
                          <div class="cv-item"><h3>Objetivo</h3><p>Desenvolver soluções digitais práticas, organizadas e bem pensadas.</p></div>
                     </div>
                </div>
@@ -235,11 +235,11 @@
                               <div class="contato-item"><strong>Localização</strong><span>Minas Gerais - Brasil</span></div>
                          </div>
 
-                         <form>
-                              <input id="nome" type="text" placeholder="Seu nome">
-                              <input type="email" placeholder="Seu e-mail">
-                              <textarea placeholder="Sua mensagem"></textarea>
-                              <button class="botao botao-principal" type="submit">Enviar mensagem</button>
+                         <form onsubmit="enviarFormulario(event)">
+                              <input id="nome" type="text" placeholder="Seu nome" required>
+                              <input id="email" type="email" placeholder="Seu e-mail" required>
+                              <textarea id="mensagem" placeholder="Sua mensagem" required></textarea>
+                              <button class="botao botao-principal" type="submit">Enviar pelo WhatsApp</button>
                          </form>
                     </div>
                </div>
